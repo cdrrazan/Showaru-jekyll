@@ -1,620 +1,720 @@
 /*
-* LittleLink Button Styles
-* https://littlelink.io
-* Free to use under the MIT license
-* http://www.opensource.org/licenses/mit-license.php
-*/
+ * ==============================================================================
+ * Brand Button Styles
+ * ==============================================================================
+ * Social media and platform-specific button color schemes
+ * Based on LittleLink by Seth Cottle
+ * https://littlelink.io
+ * 
+ * Free to use under the MIT license
+ * http://www.opensource.org/licenses/mit-license.php
+ * 
+ * Each brand button uses CSS custom properties for flexible theming:
+ *   - --button-text: Text color for the button
+ *   - --button-background: Background color or gradient
+ *   - --button-border: Optional border styling
+ * ==============================================================================
+ */
 
-/* Brand Button Base Styles
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
-/* Only include brand-specific button styling here */
-.button,button {
-  color:var(--button-text,#000000);
-  background-color:var(--button-background,transparent);
-	border:var(--button-border,none);
-	transition:filter 0.2s ease,transform 0.2s ease;
+/* ==============================================================================
+ * Base Button Styles
+ * ==============================================================================
+ * Shared styles and transitions for all button variants
+ * ------------------------------------------------------------------------------ */
+
+/**
+ * Base button styling
+ * Uses CSS variables for flexible theming
+ */
+.button,
+button {
+  color: var(--button-text, #000000);
+  background-color: var(--button-background, transparent);
+  border: var(--button-border, none);
+  transition: filter 0.2s ease, transform 0.2s ease;
 }
 
-/* Global Button Hover Effect
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
-.button:hover,button:hover {
-	filter:brightness(90%);
-	transform:translateY(-1px);
+/**
+ * Global button hover effect
+ * Provides consistent interactive feedback across all buttons
+ */
+.button:hover,
+button:hover {
+  filter: brightness(90%);
+  transform: translateY(-1px);
 }
 
-/* Button Icons
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
+/**
+ * Button icon styling
+ * Allows for icon color filtering if needed
+ */
 .icon {
-	filter:var(--icon-filter,none);
+  filter: var(--icon-filter, none);
 }
 
-/* Brand-Specific Styles
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
+/* ==============================================================================
+ * Brand-Specific Button Styles
+ * ==============================================================================
+ * Individual platform color schemes and styling
+ * Organized alphabetically by brand name
+ * ------------------------------------------------------------------------------ */
 
-/* Default */
+/* ==========================================
+ * Default Button
+ * ==========================================
+ * Generic blue button style
+ */
 .button.button-default {
-	--button-text:#ffffff;
-	--button-background:#2457F5;
-	--button-border:1px solid #ffffff;
+  --button-text: #ffffff;
+  --button-background: #2457F5;
+  --button-border: 1px solid #ffffff;
 }
 
-/* Amazon */
+/* ==========================================
+ * Amazon
+ * ==========================================
+ * Black text on white background
+ */
 .button-amazon {
-	--button-text:#000000;
-	--button-background:#FFFFFF;
-	--button-border:1px solid #212121;
+  --button-text: #000000;
+  --button-background: #FFFFFF;
+  --button-border: 1px solid #212121;
 }
 
-/* Amazon Music */
+/* Amazon Music - Blue gradient background */
 .button-amazon-music {
-	--button-text:#000000;
-	--button-background:#25D1DA;
+  --button-text: #000000;
+  --button-background: #25D1DA;
 }
 
-/* Apple App Store */
+/* Apple App Store - Black background with white text */
 .button-appstore {
-	--button-text:#FFFFFF;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #FFFFFF;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Apple Invites */
+/* Apple Invites - Black background with white text */
 .button-invites {
-	--button-text:#FFFFFF;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #FFFFFF;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Apple Music */
+/* Apple Music - Black background with white text */
 .button-apple-music {
-	--button-text:#ffffff;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Apple Music Alt */
+/* Apple Music Alt - Red gradient background */
 .button-apple-music-alt {
-	--button-text:#ffffff;
-	background-image:linear-gradient(to bottom,#FB5C74,#FA233B);
+  --button-text: #ffffff;
+  background-image: linear-gradient(to bottom, #FB5C74, #FA233B);
 }
 
-/* Apple Podcasts */
+/* Apple Podcasts - Black background with white text */
 .button-apple-podcasts {
-	--button-text:#ffffff;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Apple Podcasts Alt */
+/* Apple Podcasts Alt - Purple gradient background */
 .button-apple-podcasts-alt {
-	--button-text:#ffffff;
-	background-image:linear-gradient(to bottom,#F452FF,#832BC1);
+  --button-text: #ffffff;
+  background-image: linear-gradient(to bottom, #F452FF, #832BC1);
 }
 
-/* Bandcamp */
+/* Bandcamp - Teal background */
 .button-bandcamp {
-	--button-text:#ffffff;
-	--button-background:#1d9fc3;
+  --button-text: #ffffff;
+  --button-background: #1d9fc3;
 }
 
-/* Behance */
+/* Behance - Blue background */
 .button-behance {
-	--button-text:#ffffff;
-	--button-background:#0057FF;
-  --button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #0057FF;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Bluesky */
+/* Bluesky - Blue background */
 .button-bluesky {
-	--button-text:#FFFFFF;
-	--button-background:#1185FE;
+  --button-text: #FFFFFF;
+  --button-background: #1185FE;
 }
 
-/* Bluesky Alt */
+/* Bluesky Alt - White background with black border */
 .button-bluesky-alt {
-	--button-text:#000000;
-	--button-background:#FFFFFF;
-	--button-border:1px solid #000000;
+  --button-text: #000000;
+  --button-background: #FFFFFF;
+  --button-border: 1px solid #000000;
 }
 
-/* Buy Me a Coffee */
+/* Buy Me a Coffee - Yellow background */
 .button-coffee {
-	--button-text:#000000;
-	--button-background:#ffdd00;
+  --button-text: #000000;
+  --button-background: #ffdd00;
 }
 
-/* Cal.com */
+/* Cal.com - Black background with white text */
 .button-cal {
-	--button-text:#FFFFFF;
-	--button-background:#292929;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #FFFFFF;
+  --button-background: #292929;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Calendly */
+/* Calendly - Blue background */
 .button-calendly {
-	--button-text:#FFFFFF;
-	--button-background:#006BFF;
+  --button-text: #FFFFFF;
+  --button-background: #006BFF;
 }
 
-/* Cash App */
+/* Cash App - Green gradient background */
 .button-cash-app {
-	--button-text:#ffffff;
-	background-image:linear-gradient(to bottom,#00d64b,#00c244);
+  --button-text: #ffffff;
+  background-image: linear-gradient(to bottom, #00d64b, #00c244);
 }
 
-/* dev.to */
+/* dev.to - Light gray background */
 .button-dev-to {
-	--button-text:#000000;
-	--button-background:#f5f5f5;
-	--button-border:1px solid #212121;
+  --button-text: #000000;
+  --button-background: #f5f5f5;
+  --button-border: 1px solid #212121;
 }
 
-/* Discogs */
+/* Discogs - White background with black border */
 .button-discogs {
-	--button-text:#000000;
-	--button-background:#FFFFFF;
-	--button-border:1px solid #000000;
+  --button-text: #000000;
+  --button-background: #FFFFFF;
+  --button-border: 1px solid #000000;
 }
 
-/* Discogs Alt */
+/* Discogs Alt - Black background with white border */
 .button-discogs-alt {
-	--button-text:#FFFFFF;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #FFFFFF;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Discord */
+/* Discord - Purple background */
 .button-discord {
-	--button-text:#ffffff;
-	--button-background:#5865F2;
+  --button-text: #ffffff;
+  --button-background: #5865F2;
 }
 
-/* Dribbble */
+/* Dribbble - White background with black border */
 .button-dribbble {
-	--button-text:#000000;
-	--button-background:#FFFFFF;
-	--button-border:1px solid #212121;
+  --button-text: #000000;
+  --button-background: #FFFFFF;
+  --button-border: 1px solid #212121;
 }
 
-/* Etsy */
+/* Etsy - Orange background */
 .button-etsy {
-	--button-text:#ffffff;
-	--button-background:#F45800;
+  --button-text: #ffffff;
+  --button-background: #F45800;
 }
 
-/* Facebook */
+/* ==========================================
+ * Facebook
+ * ==========================================
+ * Facebook blue background
+ */
 .button-faceb {
-	--button-text:#ffffff;
-	--button-background:#0866FF;
+  --button-text: #ffffff;
+  --button-background: #0866FF;
 }
 
-/* Facebook Messenger */
+/* Facebook Messenger - Facebook blue background */
 .button-messenger {
-	--button-text:#ffffff;
-	--button-background:#0866FF;
+  --button-text: #ffffff;
+  --button-background: #0866FF;
 }
 
-/* Figma */
+/* Figma - Black background with white text */
 .button-figma {
-	--button-text:#ffffff;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Fiverr */
+/* Fiverr - Green background */
 .button-fiverr {
-	--button-text:#ffffff;
-	--button-background:#1DBF73;
+  --button-text: #ffffff;
+  --button-background: #1DBF73;
 }
 
-/* Flickr */
+/* Flickr - Black background with white text */
 .button-flickr {
-	--button-text:#ffffff;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* GitHub */
+/* ==========================================
+ * GitHub
+ * ==========================================
+ * Black background with white text
+ */
 .button-github {
-	--button-text:#ffffff;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* GitLab */
+/* GitLab - Purple background */
 .button-gitlab {
-	--button-text:#ffffff;
-	--button-background:#6151b2;
+  --button-text: #ffffff;
+  --button-background: #6151b2;
 }
 
-/* GoFundMe */
+/* GoFundMe - Green background */
 .button-gofundme {
-	--button-text:#ffffff;
-	--button-background:#02A95C;
+  --button-text: #ffffff;
+  --button-background: #02A95C;
 }
 
-/* Goodreads */
+/* Goodreads - Beige background with dark border */
 .button-goodreads {
-	--button-text:#333333;
-	--button-background:#f3f1e6;
-	--button-border:1px solid #212121;
+  --button-text: #333333;
+  --button-background: #f3f1e6;
+  --button-border: 1px solid #212121;
 }
 
-/* Google Black */
+/* Google Black - Black background with white text */
 .button-google-black {
-	--button-text:#FFFFFF;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #FFFFFF;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Google Play Store */
+/* Google Play Store - Black background with white text */
 .button-playstore {
-	--button-text:#FFFFFF;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #FFFFFF;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Google Scholar */
+/* Google Scholar - White background with black border */
 .button-google-scholar {
-	--button-text:#000000;
-	--button-background:#FFFFFF;
-	--button-border:1px solid #212121;
+  --button-text: #000000;
+  --button-background: #FFFFFF;
+  --button-border: 1px solid #212121;
 }
 
-/* Hashnode */
+/* Hashnode - White background with black border */
 .button-hashnode {
-	--button-text:#000000;
-	--button-background:#ffffff;
-	--button-border:1px solid #212121;
+  --button-text: #000000;
+  --button-background: #ffffff;
+  --button-border: 1px solid #212121;
 }
 
-/* Instagram */
+/* ==========================================
+ * Instagram
+ * ==========================================
+ * Gradient background (purple to pink to orange)
+ */
 .button-instagram {
-	--button-text:#ffffff;
-	background-image:linear-gradient(-135deg,#1400c8,#b900b4,#f50000);
+  --button-text: #ffffff;
+  background-image: linear-gradient(-135deg, #1400c8, #b900b4, #f50000);
 }
 
-/* Kick */
+/* ==========================================
+ * Kick
+ * ==========================================
+ * Black background with white border
+ */
 .button-kick {
-	--button-text:#ffffff;
-	--button-background:#000000;
-	--button-border:1px solid #ffffff;
+  --button-text: #ffffff;
+  --button-background: #000000;
+  --button-border: 1px solid #ffffff;
 }
 
-/* Kick Alt */
+/* Kick Alt - Green background */
 .button-kick-alt {
-	--button-text:#000000;
-	--button-background:#01e701;
+  --button-text: #000000;
+  --button-background: #01e701;
 }
 
-/* Kickstarter */
+/* Kickstarter - Green background */
 .button-kickstarter {
-	--button-text:#ffffff;
-	--button-background:#05ce78;
+  --button-text: #ffffff;
+  --button-background: #05ce78;
 }
 
-/* Kit */
+/* Kit - Black background with white text */
 .button-kit {
-	--button-text:#ffffff;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Ko-fi */
+/* Ko-fi - Black background with white text */
 .button-ko-fi {
-	--button-text:#ffffff;
-	--button-background:#000000;
-  --button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Last.fm */
+/* ==========================================
+ * Last.fm
+ * ==========================================
+ * Red background
+ */
 .button-last-fm {
-	--button-text:#ffffff;
-	--button-background:#D51007;
+  --button-text: #ffffff;
+  --button-background: #D51007;
 }
 
-/* Letterboxd */
+/* Letterboxd - Dark blue background */
 .button-letterboxd {
-	--button-text:#ffffff;
-	--button-background:#2c3440;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #2c3440;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Line */
+/* Line - Green background */
 .button-line {
-	--button-text:#FFFFFF;
-	--button-background:#06C755;
+  --button-text: #FFFFFF;
+  --button-background: #06C755;
 }
 
-/* LinkedIn */
+/* LinkedIn - Blue background */
 .button-linked {
-	--button-text:#ffffff;
-	--button-background:#2867b2;
+  --button-text: #ffffff;
+  --button-background: #2867b2;
 }
 
-/* Mailchimp */
+/* ==========================================
+ * Mailchimp
+ * ==========================================
+ * Yellow background
+ */
 .button-mailchimp {
-	--button-text:#000000;
-	--button-background:#FFE01B;
+  --button-text: #000000;
+  --button-background: #FFE01B;
 }
 
-/* Mastodon */
+/* Mastodon - Dark purple background */
 .button-mastodon {
-	--button-text:#ffffff;
-	--button-background:#17063B;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #17063B;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Matrix */
+/* Matrix - White background with black border */
 .button-matrix {
-	--button-text:#000000;
-	--button-background:#ffffff;
-	--button-border:1px solid #000000;
+  --button-text: #000000;
+  --button-background: #ffffff;
+  --button-border: 1px solid #000000;
 }
 
-/* Medium */
+/* Medium - Black background with white text */
 .button-medium {
-	--button-text:#ffffff;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Microsoft */
+/* Microsoft - Black background with white text */
 .button-microsoft {
-	--button-text:#ffffff;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Notion */
+/* Notion - White background with black border */
 .button-notion {
-	--button-text:#000000;
-	--button-background:#ffffff;
-	--button-border:1px solid #212121;
+  --button-text: #000000;
+  --button-background: #ffffff;
+  --button-border: 1px solid #212121;
 }
 
-/* Obsidian */
+/* Obsidian - Dark gray background */
 .button.button-obsidian {
-	--button-text:#ffffff;
-	--button-background:#262626;
-	--button-border:1px solid #ffffff;
+  --button-text: #ffffff;
+  --button-background: #262626;
+  --button-border: 1px solid #ffffff;
 }
 
-/* OnlyFans */
+/* OnlyFans - Cyan background */
 .button-onlyfans {
-	--button-text:#ffffff;
-	--button-background:#00AEEF;
+  --button-text: #ffffff;
+  --button-background: #00AEEF;
 }
 
-/* Patreon */
+/* ==========================================
+ * Patreon
+ * ==========================================
+ * Black background with white text
+ */
 .button-patreon {
-	--button-text:#ffffff;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* PayPal */
+/* PayPal - Dark blue background */
 .button-paypal {
-	--button-text:#ffffff;
-	--button-background:#002991;
-  --button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #002991;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Pinterest */
+/* Pinterest - White background with black border */
 .button-pinterest {
-	--button-text:#000000;
-	--button-background:#ffffff;
-	--button-border:1px solid #212121;
+  --button-text: #000000;
+  --button-background: #ffffff;
+  --button-border: 1px solid #212121;
 }
 
-/* Product Hunt */
+/* Product Hunt - White background with black border */
 .button-product-hunt {
-	--button-text:#000000;
-	--button-background:#ffffff;
-	--button-border:1px solid #212121;
+  --button-text: #000000;
+  --button-background: #ffffff;
+  --button-border: 1px solid #212121;
 }
 
-/* Reddit */
+/* ==========================================
+ * Reddit
+ * ==========================================
+ * Orange background
+ */
 .button-reddit {
-	--button-text:#FFFFFF;
-	--button-background:#FF4500;
+  --button-text: #FFFFFF;
+  --button-background: #FF4500;
 }
 
-/* Shop */
+/* ==========================================
+ * Shop
+ * ==========================================
+ * Purple background
+ */
 .button-shop {
-	--button-text:#ffffff;
-	--button-background:#5A31F4;
+  --button-text: #ffffff;
+  --button-background: #5A31F4;
 }
 
-/* Signal */
+/* Signal - Blue background */
 .button-signal {
-	--button-text:#ffffff;
-	--button-background:#3B45FD;
+  --button-text: #ffffff;
+  --button-background: #3B45FD;
 }
 
-/* Signal Alt */
+/* Signal Alt - Light blue background with black text */
 .button-signal-alt {
-	--button-text:#3B45FD;
-	--button-background:#E3E8FE;
-	--button-border:1px solid #000000;
+  --button-text: #3B45FD;
+  --button-background: #E3E8FE;
+  --button-border: 1px solid #000000;
 }
 
-/* Slack */
+/* Slack - White background with black border */
 .button-slack {
-	--button-text:#000000;
-	--button-background:#FFFFFF;
-	--button-border:1px solid #212121;
+  --button-text: #000000;
+  --button-background: #FFFFFF;
+  --button-border: 1px solid #212121;
 }
 
-/* Snapchat */
+/* Snapchat - Yellow background */
 .button-snapchat {
-	--button-text:#000000;
-	--button-background:#fffc00;
+  --button-text: #000000;
+  --button-background: #fffc00;
 }
 
-/* SoundCloud */
+/* SoundCloud - Orange background */
 .button-soundcloud {
-	--button-text:#ffffff;
-	--button-background:#ff5500;
+  --button-text: #ffffff;
+  --button-background: #ff5500;
 }
 
-/* Spotify */
+/* ==========================================
+ * Spotify
+ * ==========================================
+ * Green background with dark text
+ */
 .button-spotify {
-	--button-text:#191414;
-	--button-background:#1db954;
+  --button-text: #191414;
+  --button-background: #1db954;
 }
 
-/* Spotify Alt */
+/* Spotify Alt - Black background with white text */
 .button-spotify-alt {
-	--button-text:#FFFFFF;
-	--button-background:#191414;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #FFFFFF;
+  --button-background: #191414;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Square */
+/* Square - Blue background */
 .button-square {
-	--button-text:#FFFFFF;
-	--button-background:#006AFF;
+  --button-text: #FFFFFF;
+  --button-background: #006AFF;
 }
 
-/* Stack Overflow */
+/* Stack Overflow - White background with black border */
 .button-stack-overflow {
-	--button-text:#000000;
-	--button-background:#FFFFFF;
-	--button-border:1px solid #000000;
+  --button-text: #000000;
+  --button-background: #FFFFFF;
+  --button-border: 1px solid #000000;
 }
 
-/* Steam */
+/* Steam - Blue gradient background */
 .button-steam {
-	--button-text:#ffffff;
-	background-image:linear-gradient(90deg,#08BBFF,#2B75FF);
+  --button-text: #ffffff;
+  background-image: linear-gradient(90deg, #08BBFF, #2B75FF);
 }
 
-/* Steam Alt */
+/* Steam Alt - Dark blue gradient background */
 .button-steam-alt {
-	--button-text:#ffffff;
-	background-image:linear-gradient(90deg,#09172a,#072a57,#0c5085);
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  background-image: linear-gradient(90deg, #09172a, #072a57, #0c5085);
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Strava */
+/* Strava - Orange background */
 .button-strava {
-	--button-text:#ffffff;
-	--button-background:#fc5200;
+  --button-text: #ffffff;
+  --button-background: #fc5200;
 }
 
-/* Substack */
+/* Substack - Orange background */
 .button-substack {
-	--button-text:#ffffff;
-	--button-background:#FF6719;
+  --button-text: #ffffff;
+  --button-background: #FF6719;
 }
 
-/* Telegram */
+/* ==========================================
+ * Telegram
+ * ==========================================
+ * Light blue background
+ */
 .button-telegram {
-	--button-text:#ffffff;
-	--button-background:#3faee8;
+  --button-text: #ffffff;
+  --button-background: #3faee8;
 }
 
-/* Threads */
+/* Threads - Black background with white text */
 .button-threads {
-	--button-text:#FFFFFF;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #FFFFFF;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Threema */
+/* Threema - Green background */
 .button-threema {
-	--button-text:#000000;
-	--button-background:#3fe669;
+  --button-text: #000000;
+  --button-background: #3fe669;
 }
 
-/* TikTok */
+/* ==========================================
+ * TikTok
+ * ==========================================
+ * Black background with white text
+ */
 .button-tiktok {
-	--button-text:#ffffff;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Trello */
+/* Trello - Blue background */
 .button-trello {
-	--button-text:#ffffff;
-	--button-background:#0065ff;
+  --button-text: #ffffff;
+  --button-background: #0065ff;
 }
 
-/* Tumblr */
+/* Tumblr - Black background with white text */
 .button-tumb {
-	--button-text:#ffffff;
-	--button-background:#131313;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #131313;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* Twitch */
+/* Twitch - Purple background */
 .button-twitch {
-	--button-text:#ffffff;
-	--button-background:#9146ff;
+  --button-text: #ffffff;
+  --button-background: #9146ff;
 }
 
-/* Unsplash */
+/* Unsplash - White background with black border */
 .button-unsplash {
-	--button-text:#000000;
-	--button-background:#ffffff;
-	--button-border:1px solid #212121;
+  --button-text: #000000;
+  --button-background: #ffffff;
+  --button-border: 1px solid #212121;
 }
 
-/* Venmo */
+/* ==========================================
+ * Venmo
+ * ==========================================
+ * Blue background
+ */
 .button-venmo {
-	--button-text:#ffffff;
-	--button-background:#008CFF;
+  --button-text: #ffffff;
+  --button-background: #008CFF;
 }
 
-/* Vimeo */
+/* Vimeo - Cyan background */
 .button-vimeo {
-	--button-text:#ffffff;
-	--button-background:#1ab7ea;
+  --button-text: #ffffff;
+  --button-background: #1ab7ea;
 }
 
-/* VSCO */
+/* VSCO - Black background with white text */
 .button-vsco {
-	--button-text:#FFFFFF;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #FFFFFF;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* WhatsApp */
+/* ==========================================
+ * WhatsApp
+ * ==========================================
+ * Gray background
+ */
 .button-whatsapp {
-	--button-text:#ffffff;
-	--button-background:#455a64;
+  --button-text: #ffffff;
+  --button-background: #455a64;
 }
 
-/* WordPress */
+/* WordPress - Blue background */
 .button-wordpress {
-	--button-text:#ffffff;
-	--button-background:#3858E9;
+  --button-text: #ffffff;
+  --button-background: #3858E9;
 }
 
-/* X */
+/* ==========================================
+ * X (formerly Twitter)
+ * ==========================================
+ * Black background with white text
+ */
 .button-x {
-	--button-text:#FFFFFF;
-	--button-background:#000000;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #FFFFFF;
+  --button-background: #000000;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* YouTube */
+/* ==========================================
+ * YouTube
+ * ==========================================
+ * Gray background with white border
+ */
 .button-yt {
-	--button-text:#ffffff;
-	--button-background:#282828;
-	--button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #282828;
+  --button-border: 1px solid #FFFFFF;
 }
 
-/* YouTube Alt */
+/* YouTube Alt - Red background */
 .button-yt-alt {
-	--button-text:#ffffff;
-	--button-background:#FF0000;
+  --button-text: #ffffff;
+  --button-background: #FF0000;
 }
 
-/* Zoom */
+/* Zoom - Blue background */
 .button-zoom {
-	--button-text:#ffffff;
-	--button-background:#0B5CFF;
-  --button-border:1px solid #FFFFFF;
+  --button-text: #ffffff;
+  --button-background: #0B5CFF;
+  --button-border: 1px solid #FFFFFF;
 }

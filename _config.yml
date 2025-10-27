@@ -1,21 +1,57 @@
+# ==============================================================================
 # Site Preferences
+# ==============================================================================
+
+# Theme configuration for the site
+# Options: theme-auto, theme-light, theme-dark
 site:
   theme: theme-auto
 
+# ==============================================================================
 # Site Settings
+# ==============================================================================
+
+# Site title displayed in the header and browser tab
 title: Showaru
+
+# Brief description of the site shown below the avatar
 description: A Fast & Minimal Link Hub Built with Jekyll
+
+# Base URL of the site (replace with your actual domain)
 url: https://example.com
-baseurl: ""  # Set to "" or the subdirectory if deploying to a subfolder
+
+# Base URL path for Jekyll (empty string for root, or subdirectory path)
+baseurl: ""
+
+# Favicon icon path (displayed in browser tab)
 favicon: /assets/images/avatar.png
+
+# Avatar image path (standard resolution)
 avatar: /assets/images/avatar.png
+
+# Avatar image path (high resolution for retina displays)
 avatar_2x: /assets/images/avatar@2x.png
+
+# Meta tags for SEO and social sharing
 meta:
   description: An open source DIY Linktree alternative.
   keywords: Jekyll, DIY, Open Source Littlelink
+
+# Site author name
 author: John Doe
 
+# ==============================================================================
 # Site Links
+# ==============================================================================
+
+# Array of social media/profile links to display as buttons
+# Each link requires:
+#   - name: Internal identifier for the link
+#   - url: Destination URL for the link
+#   - icon: SVG icon filename from /assets/images/icons/
+#   - alt: Alternative text for the icon (accessibility)
+#   - button_text: Display text on the button
+#   - button_class: CSS class for button styling
 links:
   - { name: "LittleLink", url: "#", icon: "littlelink.svg", alt: "LittleLink Logo", button_text: "LittleLink", button_class: "button-default" }
   - { name: "Facebook", url: "#", icon: "facebook.svg", alt: "Facebook Logo", button_text: "Find us on Facebook", button_class: "button-faceb" }
@@ -38,9 +74,9 @@ links:
   - { name: "Telegram", url: "#", icon: "telegram.svg", alt: "Telegram Logo", button_text: "Telegram", button_class: "button-telegram" }
   - { name: "Buy Me A Coffee", url: "#", icon: "buy-me-a-coffee.svg", alt: "Buy Me A Coffee Logo", button_text: "Buy Me A Coffee", button_class: "button-coffee" }
 
+# ==============================================================================
 # Site Footer
-# TBD
+# ==============================================================================
 
-
-
-
+# Footer content and settings
+# TBD - To be determined

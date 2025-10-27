@@ -1,55 +1,114 @@
 <!DOCTYPE html>
-
 <!--
-  To change the theme, change the class on the html tag below to one of:
-  - theme-auto: Automatically switches based on user's system preferences
-  - theme-light: Forces light theme
-  - theme-dark: Forces dark theme
+  ==============================================================================
+  Default Layout Template
+  ==============================================================================
+  This is the base HTML template that wraps all pages in the Jekyll site.
+  All pages inherit from this layout.
+  ==============================================================================
 -->
 
-<html class={{ site.theme.type }} lang="en"><!-- Update`class="theme-auto" with your preference -->
+<!--
+  Theme Selection
+  Modify the class on the html tag to change the color scheme:
+  
+  Options:
+    - theme-auto: Automatically switches based on user's system preferences
+    - theme-light: Forces light theme regardless of system settings
+    - theme-dark: Forces dark theme regardless of system settings
+-->
+<html class={{ site.theme.type }} lang="en">
 
-<!-- Head Content -->
+<!-- ==============================================================================
+     Document Head
+     Contains metadata, stylesheets, and other head elements
+     ============================================================================== -->
 <head>
+
+  <!-- Character encoding for the document -->
   <meta charset="utf-8">
+
+  <!-- Viewport configuration for responsive design -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- Page Title - Change this to your name/brand (50-60 characters recommended) -->
+  <!-- Page Title
+       Displayed in browser tab and bookmarks
+       Recommended length: 50-60 characters
+       Change in _config.yml -->
   <title>{{ site.title }}</title>
-  <link rel="icon" type="image/x-icon" href={{ site.favicon }}><!-- Update this with your own favicon -->
 
-  <!-- Meta Description - Write a description (150-160 characters recommended) -->
-  <meta name="description" content={{ site.meta.description }}>
+  <!-- Favicon
+       Small icon displayed in browser tabs and bookmarks
+       Replace in _config.yml with your own favicon -->
+  <link rel="icon" 
+        type="image/x-icon" 
+        href={{ site.favicon }}>
 
-  <!-- Keywords -->
-  <meta name="keywords" content={{ site.meta.keywords }}>
+  <!-- Meta Description
+       Used by search engines and social media platforms
+       Recommended length: 150-160 characters
+       Important for SEO -->
+  <meta name="description" 
+        content={{ site.meta.description }}>
 
-  <!-- Canonical URL - Helps prevent duplicate content issues -->
-  <meta rel="canonical" href="{{ site.baseurl }}">
+  <!-- Meta Keywords
+       Used to help search engines understand page content
+       Comma-separated list of relevant keywords -->
+  <meta name="keywords" 
+        content={{ site.meta.keywords }}>
 
-  <!-- Author Information -->
-  <meta name="author" content="{{ site.author.name }}">
+  <!-- Canonical URL
+       Helps prevent duplicate content issues in search engines
+       Points to the preferred version of the page -->
+  <meta rel="canonical" 
+        href="{{ site.baseurl }}">
 
-  <!-- Stylesheets -->
+  <!-- Author Information
+       Identifies the site author -->
+  <meta name="author" 
+        content="{{ site.author.name }}">
+
+  <!-- ========================================================================
+       Stylesheets
+       Loaded in order for proper CSS cascade
+       ======================================================================== -->
+
+  <!-- Reset stylesheet - Normalizes browser defaults -->
   <link rel="stylesheet" href="/assets/css/reset.css">
+
+  <!-- Main stylesheet - Core styles and layout -->
   <link rel="stylesheet" href="/assets/css/style.css">
+
+  <!-- Brand buttons stylesheet - Social media button styles -->
   <link rel="stylesheet" href="/assets/css/brands.css">
 
-  <!-- LittleLink Extended Stylesheets -->
+  <!-- Extended brand stylesheet - Additional button styles -->
   <link rel="stylesheet" href="/assets/css/brands-extended.css">
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <!-- ========================================================================
+       Google Fonts
+       Preloads font resources for better performance
+       ======================================================================== -->
+
+  <!-- Preconnect to Google Fonts domain for faster loading -->
+  <link rel="preconnect" 
+        href="https://fonts.googleapis.com">
+  <link rel="preconnect" 
+        href="https://fonts.gstatic.com" 
+        crossorigin>
+
+  <!-- Load Outfit font family with variable weights (100-900) -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" 
+        rel="stylesheet">
 
 </head>
-<!-- End of Head Content -->
 
-<!-- Body Content -->
+<!-- ==============================================================================
+     Document Body
+     Contains the main content injected by Jekyll
+     ============================================================================== -->
 <body>
-    {{ content }}
+  {{ content }}
 </body>
-<!-- End of Body Content -->
 
 </html>

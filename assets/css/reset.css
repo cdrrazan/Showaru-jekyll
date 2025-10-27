@@ -1,16 +1,29 @@
 /*
-* LittleLink Reset
-* A minimal CSS reset for LittleLink
-*/
+ * ==============================================================================
+ * CSS Reset Stylesheet
+ * ==============================================================================
+ * A minimal, modern CSS reset based on LittleLink
+ * Normalizes browser defaults to ensure consistent rendering across browsers
+ * ==============================================================================
+ */
 
-/* Box sizing rules */
+/* ==============================================================================
+ * Box Sizing Rules
+ * ==============================================================================
+ * Ensures consistent box model across all elements
+ * ------------------------------------------------------------------------------ */
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
 
-/* Remove default margin */
+/* ==============================================================================
+ * Default Margin Reset
+ * ==============================================================================
+ * Removes default margins from common elements
+ * Creates consistent spacing starting point
+ * ------------------------------------------------------------------------------ */
 body,
 h1,
 h2,
@@ -24,7 +37,12 @@ dd {
   margin: 0;
 }
 
-/* Remove list styles on ul, ol elements */
+/* ==============================================================================
+ * List Style Reset
+ * ==============================================================================
+ * Removes default list styles and spacing
+ * Provides clean slate for custom list styling
+ * ------------------------------------------------------------------------------ */
 ul,
 ol {
   list-style: none;
@@ -32,12 +50,22 @@ ol {
   padding: 0;
 }
 
-/* Set core root defaults */
+/* ==============================================================================
+ * Core Root Defaults
+ * ==============================================================================
+ * Enables smooth scrolling for better user experience
+ * ------------------------------------------------------------------------------ */
 html:focus-within {
   scroll-behavior: smooth;
 }
 
-/* Set core body defaults */
+/* ==============================================================================
+ * Core Body Defaults
+ * ==============================================================================
+ * Sets minimum height to fill viewport
+ * Optimizes text rendering for readability
+ * Applies font smoothing for crisp text on all platforms
+ * ------------------------------------------------------------------------------ */
 body {
   min-height: 100vh;
   text-rendering: optimizeSpeed;
@@ -45,14 +73,24 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Make images easier to work with */
+/* ==============================================================================
+ * Image Handling
+ * ==============================================================================
+ * Makes images responsive by default
+ * Ensures images never overflow their containers
+ * ------------------------------------------------------------------------------ */
 img,
 picture {
   max-width: 100%;
   display: block;
 }
 
-/* Inherit fonts for inputs and buttons */
+/* ==============================================================================
+ * Form Element Font Inheritance
+ * ==============================================================================
+ * Ensures form elements inherit font settings from parent
+ * Maintains consistent typography throughout the site
+ * ------------------------------------------------------------------------------ */
 input,
 button,
 textarea,
@@ -60,7 +98,13 @@ select {
   font: inherit;
 }
 
-/* Remove all animations and transitions for people that prefer not to see them */
+/* ==============================================================================
+ * Reduced Motion Support
+ * ==============================================================================
+ * Respects user preference for reduced motion
+ * Essential for accessibility (WCAG 2.1)
+ * Removes animations and transitions for users who prefer minimal motion
+ * ------------------------------------------------------------------------------ */
 @media (prefers-reduced-motion: reduce) {
   html:focus-within {
     scroll-behavior: auto;
@@ -75,7 +119,13 @@ select {
   }
 }
 
-/* Modern focus styles */
+/* ==============================================================================
+ * Modern Focus Styles
+ * ==============================================================================
+ * Provides clear visual feedback for keyboard navigation
+ * Only shows focus outline when element is focused via keyboard
+ * Hides focus outline for mouse users (better aesthetics)
+ * ------------------------------------------------------------------------------ */
 :focus:not(:focus-visible) {
   outline: none;
 }
@@ -85,7 +135,12 @@ select {
   outline-offset: 2px;
 }
 
-/* Remove touch callout on iOS */
+/* ==============================================================================
+ * iOS Touch Callout Removal
+ * ==============================================================================
+ * Prevents iOS long-press menu on links
+ * Provides cleaner touch interaction on mobile devices
+ * ------------------------------------------------------------------------------ */
 a {
   -webkit-touch-callout: none;
 }

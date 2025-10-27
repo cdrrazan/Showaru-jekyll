@@ -1,50 +1,79 @@
 ---
+# Jekyll Front Matter
+# Specifies the layout template and page title for this page
 layout: default
 title: Welcome to the Profile Page Generator
 ---
 
+<!--
+  Main content container
+  Centers all content vertically and horizontally
+-->
 <div class="container">
-    <div class="column">
+  <div class="column">
 
-        <!--
-          By default, the Avatar is rounded. Use the following:
-          - avatar--rounded: Automatically rounds the image
-          - avatar--soft: Slightly rounds the image
-          - avatar--none: Removes any rounding
+    <!--
+      Avatar Image
+      Displays the user's profile picture at the top of the page.
+      
+      Avatar styling options:
+        - avatar--rounded: Fully rounds the image (default)
+        - avatar--soft: Adds slight rounded corners
+        - avatar--none: No rounding (square image)
+      
+      The srcset attribute provides a high-resolution image for retina displays.
+      Replace 'site.avatar' in _config.yml with your own image path.
+    -->
+    <img class="avatar avatar--rounded" 
+         src="{{ site.avatar }}"
+         srcset="{{ site.avatar_2x }} 2x" 
+         alt="{{ site.title }}">
 
-          Be sure to replace the src with your own image path and update the alt text
-        -->
-        <img class="avatar avatar--rounded" src="{{ site.avatar }}"
-             srcset="{{ site.avatar_2x }} 2x" alt="{{ site.title }}">
+    <!-- Site Title
+         Displays the site name or brand name below the avatar -->
+    <h1>
+      <div>{{ site.title }}</div>
+    </h1>
 
-        <!-- Replace with your name or brand -->
-        <h1>
-            <div>{{ site.title }}</div>
-        </h1>
+    <!-- Site Description
+         Brief tagline or description shown below the title -->
+    <p>{{ site.description }}</p>
 
-        <!-- Add a short description about yourself or your brand -->
-        <p>{{ site.description }}</p>
-
-        <!-- All your buttons go here -->
-        <div class="button-stack" role="navigation">
-            {% for link in site.links %}
-            <!-- {{ link.name}} -->
-            <a class="button {{ link.button_class }}" href="{{ link.url }}"
-               target="_blank" rel="noopener" role="button">
-                <img class="icon" aria-hidden="true"
-                     src="{{ '/assets/images/icons/' | append: link.icon }}"
-                     alt="{{ link.alt }}">
-                {{ link.button_text }}
-            </a>
-            {% endfor %}
-        </div>
-
-        <!-- Feel free to add your own footer information -->
-        <footer> © {{ site.time | date: "%Y" }} {{ site.title }}. All rights reserved. |
-            Build your own by forking <a
-                    href="https://github.com/cdrrazan/Showaru-jekyll" target="_blank"
-                    rel="noopener">Showaru</a>
-        </footer>
-
+    <!-- Social Links Container
+         Renders all links configured in _config.yml as branded buttons -->
+    <div class="button-stack" role="navigation">
+      {% for link in site.links %}
+      <!-- Individual Social Link Button
+           Dynamically generates buttons for each link in site.links array
+           Parameters:
+             - link.name: Internal identifier
+             - link.url: Destination URL
+             - link.icon: SVG icon filename
+             - link.button_class: CSS class for brand-specific styling
+             - link.button_text: Display text on the button
+             - link.alt: Accessibility text for icon -->
+      <a class="button {{ link.button_class }}" 
+         href="{{ link.url }}"
+         target="_blank" 
+         rel="noopener" 
+         role="button">
+        <img class="icon" 
+             aria-hidden="true"
+             src="{{ '/assets/images/icons/' | append: link.icon }}"
+             alt="{{ link.alt }}">
+        {{ link.button_text }}
+      </a>
+      {% endfor %}
     </div>
+
+    <!-- Footer
+         Copyright information with link to Showaru repository -->
+    <footer>
+      © {{ site.time | date: "%Y" }} {{ site.title }}. All rights reserved. | 
+      Build your own by forking <a href="https://github.com/cdrrazan/Showaru-jekyll" 
+                                    target="_blank" 
+                                    rel="noopener">Showaru</a>
+    </footer>
+
+  </div>
 </div>
