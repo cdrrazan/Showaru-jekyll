@@ -1,0 +1,16 @@
+# Normalize line endings for every text file.
+* text=auto eol=lf
+
+# Binary assets: never touch line endings or show diffs.
+*.png   binary
+*.jpg   binary
+*.ico   binary
+*.eot   binary
+*.ttf   binary
+*.woff  binary
+*.woff2 binary
+
+# Third-party webfont and brand icon files are vendored, not authored here.
+assets/fonts/**              linguist-vendored
+assets/images/icons/**       linguist-vendored
+assets/images/icons-extended/** linguist-vendored
