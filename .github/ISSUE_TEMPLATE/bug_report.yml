@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in Showaru looks or works wrong.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report this. Please fill in as much as you can.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Add this to `_config.yml` …
+        2. Run `bundle exec jekyll serve`
+        3. Open the page in …
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Relevant `_config.yml` snippet
+      render: yaml
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Ruby version, Jekyll version, browser and OS.
+      placeholder: Ruby 3.2.11, Jekyll 4.4.1, Firefox 133 on macOS
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag images here if the bug is visual.
