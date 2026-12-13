@@ -44,7 +44,7 @@ _Showaru is the Jekyll implementation of Seth Cottle's [LittleLink](https://gith
 
 | Layer | Tool | Version |
 |---|---|---|
-| Language | Ruby | 3.2.2 (`.ruby-version`) |
+| Language | Ruby | 3.2.11 (`.ruby-version`) |
 | Site generator | Jekyll | 4.4.1 |
 | Sass | jekyll-sass-converter / sass-embedded | 3.0.0 / 1.86.0 |
 | Dev server | WEBrick | 1.9.1 |
@@ -55,7 +55,7 @@ _Showaru is the Jekyll implementation of Seth Cottle's [LittleLink](https://gith
 
 ### Prerequisites
 
-- Ruby 3.2+ (the repo pins 3.2.2 in `.ruby-version`)
+- Ruby 3.2+ (the repo pins 3.2.11 in `.ruby-version`)
 - Bundler (`gem install bundler`)
 
 ### Install and run

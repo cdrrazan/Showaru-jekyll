@@ -32,7 +32,7 @@ body:
     attributes:
       label: Environment
       description: Ruby version, Jekyll version, browser and OS.
-      placeholder: Ruby 3.2.2, Jekyll 4.4.1, Firefox 133 on macOS
+      placeholder: Ruby 3.2.11, Jekyll 4.4.1, Firefox 133 on macOS
   - type: textarea
     id: screenshots
     attributes:

@@ -9,7 +9,7 @@ Project instructions for Claude Code. Follow everything here unless Rajan says o
 - **Name:** Showaru
 - **What it is:** a fast, minimal, self-hosted link hub (Linktree alternative) theme for Jekyll, with about 150 branded buttons. A Jekyll port of Seth Cottle's LittleLink.
 - **Repo:** `cdrrazan/Showaru-jekyll` · **Visibility:** public
-- **Stack:** Ruby 3.2.2 · Jekyll 4.4.1 · Liquid + HTML · plain CSS · jekyll-sass-converter 3.0 · hosted on Cloudflare Pages
+- **Stack:** Ruby 3.2.11 · Jekyll 4.4.1 · Liquid + HTML · plain CSS · jekyll-sass-converter 3.0 · hosted on Cloudflare Pages
 - **Live / demo:** https://showaru.theme.rsynk.com
 - **Author:** Rajan Bhattarai (@cdrrazan) · github@rajan.dev
 
